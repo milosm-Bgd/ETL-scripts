@@ -167,8 +167,8 @@ Besides the migration the code, we're improving the entire data modelling paradi
 
 By migrating this single stored procedure into a dbt DAG of models, we achieved several key benefits:
 
-1. Modularity & Readability: The logic is no longer in one 500-line 'black box'. It's in a series of small, dependent, easy-to-understand SQL files.
-2. Testability: I can now add unique and not_null tests to dim_salesforce_restaurant to guarantee data integrity automatically.
-3. Idempotency: The incremental models ensure that re-running the job doesn't create duplicates or errors and is much more efficient.
-4. Transparency: The automatically generated documentation and lineage graph in dbt make it easy for anyone on the team to understand how our key 
+1. *Modularity & Readability*: The logic is no longer in one 500-line 'black box'. It's in a series of small, dependent, easy-to-understand SQL files.
+2. *Testability*: I can now add unique and not_null tests to dim_salesforce_restaurant to guarantee data integrity automatically.
+3. *Idempotency*: The incremental models ensure that re-running the job doesn't create duplicates or errors and is much more efficient.
+4. *Transparency*: The automatically generated documentation and lineage graph in dbt make it easy for anyone on the team to understand how our key 
 dimensions are built, from the raw source to the final analytical model.
